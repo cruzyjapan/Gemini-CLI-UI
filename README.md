@@ -45,6 +45,8 @@ A desktop and mobile UI for [Gemini CLI](https://github.com/google-gemini/gemini
 - **Git Explorer** - View, stage and commit your changes. You can also switch branches
 - **Session Management** - Resume conversations, manage multiple sessions, and track history
 - **Model Selection** - Choose from multiple Gemini models including Gemini 2.5 Pro
+- **Local LLM Support** - Support for OpenAI-compatible local LLMs (llama.cpp, llamafile, etc.)
+- **Tool Calling** - Full function calling support for both Gemini and Local LLMs
 - **YOLO Mode** - Skip confirmation prompts for faster operations (use with caution)
 
 ## Quick Start
